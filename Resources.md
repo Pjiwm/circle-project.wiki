@@ -13,21 +13,21 @@
         },
         {
             "_Id":2,
-            "Streamer":[gjadgajsahwe8889d],
+            "Streamer":["gjadgajsahwe8889d"],
             "Title":"Crazy Stream!",
             "Viewers":100,
             "IsLive":true
         },
         {
             "_Id":3,
-            "Streamer":[gjadgajsahwe8889d],
+            "Streamer":["gjadgajsahwe8889d"],
             "Title":"Crazy Stream!",
             "Viewers":100,
             "IsLive":true
         },
         {
             "_Id":4,
-            "Streamer":[gjadgajsahwe8889d],
+            "Streamer":["gjadgajsahwe8889d]",
             "Title":"Crazy Stream!",
             "Viewers":100,
             "IsLive":true
@@ -38,7 +38,7 @@
 ```JSON
       {
           "_Id":4,
-          "Streamer":[gjadgajsahwe8889d],
+          "Streamer":["gjadgajsahwe8889d"],
           "Title":"Crazy Stream!",
           "Viewers":100,
           "IsLive":true
@@ -48,7 +48,7 @@
 ```JSON
       {
           "_Id":4,
-          "Streamer":[gjadgajsahwe8889d],
+          "Streamer":["gjadgajsahwe8889d"],
           "Title":"Crazy Stream!",
           "Viewers":100,
           "IsLive":true
