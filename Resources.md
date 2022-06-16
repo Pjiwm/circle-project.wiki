@@ -6,7 +6,7 @@
    [
         {
             "_Id":1,
-            "Streamer":[gjadgajsahwe8889d],
+            "Streamer":["gjadgajsahwe8889d"],
             "Title":"Crazy Stream!",
             "Viewers":100,
             "IsLive":true
