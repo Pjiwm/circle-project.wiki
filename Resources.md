@@ -78,7 +78,7 @@
          "PublicKey":"OAIlfa;mpgh[fufahlajlnsflANolfhgoawo23iholadfbt24pihtglslba",
          "Satochi":0.00009,
          "Followed":[2,4]
-     },
+     }
 ]
 ```
 * `GET` `/person/:id` Gets the person matching the specified ID
