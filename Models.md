@@ -1,8 +1,10 @@
 # Model design
 ## Models that are used in the application
 The circle makes use of 3 different types of entities for both the TrueYou web app as the backend server.
+
 The database stores these as follows:
----TODO hier plaatje uit docs.
+
+<img src="https://raw.githubusercontent.com/Pjiwm/circle-project/dev/docs/mongoose-schemas.jpg" width=40%/>
 
 **Person:**
 A person is a user of the application. A person can be both a transparent person (streamer) or a viewer on the TrueYou app.
@@ -94,9 +96,12 @@ export const ChatModel = model<IChatMessage>("chat", ChatSchema);
 ### TrueYou and backend server
 The application landscape contains 3 different apps: the android stream app, the trueyou web app and the server.
 the trueyou app and server both make use of `libs` which is a directory containing resources that can be used in different apps.
-The `libs` directory contains all the models and interfaces. The true you web app makes use of these models primarily for sending the data in the correct format to the server. This way the data is consistent in both the web app and backend server. There are interfaces for each model, this is because the schemas in the backend can't use a class but need an interface.
+The `libs` directory contains all the models and interfaces. The true you web app makes use of these models primarily for sending the data in the correct format to the server. This way the data is consistent in both the web app and *backend server. There are interfaces for each model, this is because the schemas in the backend can't use a class but need an interface.
+*schemas are located in the backend.
+
 The relation of the models with each application can be shown here:
------- todo plaatje
+
+![](https://raw.githubusercontent.com/Pjiwm/circle-project/dev/docs/relation-to-parts.jpg)
 
 ### Android streaming App
 The android app is written in java, therefor the libs folder can't be used. To get around this the model is simply rewritten in Java to prevent inconsistency. Because the streaming app has different use cases not all models are rewritten as they would serve no purpose.
@@ -141,4 +146,6 @@ public class MessageClass {
     }
 }
 ```
+![](https://raw.githubusercontent.com/Pjiwm/circle-project/dev/docs/android-models.jpg)
+
 The other models are not of any use in the android app. It's purpose it to send the streaming data over.
