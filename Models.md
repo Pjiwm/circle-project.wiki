@@ -141,3 +141,4 @@ public class MessageClass {
     }
 }
 ```
+The other models are not of any use in the android app. It's purpose it to send the streaming data over.
