@@ -1,7 +1,7 @@
 To deploy the full application the following steps are required:
 
-## Deploying TrueYou
-TrueYou is the web app used to watch streams on.
+## Deploying TruYou
+TruYou is the web app used to watch streams on.
 The web app can be deployed to a host of choice, however the code contains a configuration to deploy the web app to Firebase.
 ## Deploying the Web server with Node Media Server
 Both the node media server and the web server (backend) need to run on their own port. Ideally port 3000 and 3001.
@@ -34,5 +34,5 @@ Chatting goes via the web server as said before.
 
 ## Keys for each component
 For each application keys are needed.
-Key pairs are generated on the web server and the private keys are physically given to TrueYou users and transparents persons.
+Key pairs are generated on the web server and the private keys are physically given to TruYou users and transparents persons.
 As shown before with an environment variable the web server has its own keys pair as well.
