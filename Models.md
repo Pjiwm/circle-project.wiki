@@ -146,6 +146,6 @@ public class MessageClass {
     }
 }
 ```
-![](https://raw.githubusercontent.com/Pjiwm/circle-project/dev/docs-diagrams/android-models.jpg)
+![](https://raw.githubusercontent.com/Pjiwm/circle-project/dev/doc-diagrams/android-models.jpg)
 
 The other models are not of any use in the android app. It's purpose it to send the streaming data over.
