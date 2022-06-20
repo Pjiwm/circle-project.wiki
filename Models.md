@@ -4,7 +4,7 @@ The circle makes use of 3 different types of entities for both the TrueYou web a
 
 The database stores these as follows:
 
-<img src="https://raw.githubusercontent.com/Pjiwm/circle-project/dev/docs/mongoose-schemas.jpg" width=40%/>
+<img src="https://raw.githubusercontent.com/Pjiwm/circle-project/dev/doc-diagrams/mongoose-schemas.jpg" width=40%/>
 
 **Person:**
 A person is a user of the application. A person can be both a transparent person (streamer) or a viewer on the TrueYou app.
@@ -101,7 +101,7 @@ The `libs` directory contains all the models and interfaces. The true you web ap
 
 The relation of the models with each application can be shown here:
 
-![](https://raw.githubusercontent.com/Pjiwm/circle-project/dev/docs/relation-to-parts.jpg)
+![](https://raw.githubusercontent.com/Pjiwm/circle-project/dev/doc-diagrams/relation-to-parts.jpg)
 
 ### Android streaming App
 The android app is written in java, therefor the libs folder can't be used. To get around this the model is simply rewritten in Java to prevent inconsistency. Because the streaming app has different use cases not all models are rewritten as they would serve no purpose.
@@ -146,6 +146,6 @@ public class MessageClass {
     }
 }
 ```
-![](https://raw.githubusercontent.com/Pjiwm/circle-project/dev/docs/android-models.jpg)
+![](https://raw.githubusercontent.com/Pjiwm/circle-project/dev/docs-diagrams/android-models.jpg)
 
 The other models are not of any use in the android app. It's purpose it to send the streaming data over.
