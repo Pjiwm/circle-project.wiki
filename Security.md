@@ -30,4 +30,5 @@ A private key is given to the user beforehand.
 ### Application flow in the TruYou Angular web app
 During the fill form process a private key will be inserted. This is where the user logs in. <br />
 In the center of the diagram `KeyUtils` is referenced. This is a library in the monorepo. The same utils can be used in both front and back end. This helps with encryption and decryption consitency.
+
 ![](https://raw.githubusercontent.com/Pjiwm/circle-project/main/doc-diagrams/sequence%20diagram.jpeg)
