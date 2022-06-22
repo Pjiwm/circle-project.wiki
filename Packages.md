@@ -8,7 +8,7 @@ The packages we decided to use:
 * uuid
 
 ## node-rsa
-We dicded to use node-rsa as our main packages for encryption and decryption. This package is perfect for us to use in the monorepo because we use the same methods for encryption and decryption. We can easily create our Public and Private keys in the PKCS8 encryption scheme and encode it in base64 to send to our java android app. To make sure we can use a Node package in angular we had to add some properties in the polyfil.ts and in the tscongig.json cause it's a package mainly made to be used in a nodejs stack.
+We decided to use node-rsa as our main packages for encryption and decryption. This package is perfect for us to use in the monorepo because we use the same methods for encryption and decryption. We can easily create our Public and Private keys in the PKCS8 encryption scheme and encode it in base64 to send to our java android app. To make sure we can use a Node package in angular we had to add some properties in the polyfil.ts and in the tscongig.json cause it's a package mainly made to be used in a nodejs stack.
 
 ## sha1
 To make sure that our encrypted requests and responses are integer, we hash the object in sha1 and send the hash with an uuid. This together will be encrypted by the private key and decrypted by the public key to secure authenticity. When we decode this package we can check if integrity is guaranteed by comparing the decrypted hash with the hash of the object.
