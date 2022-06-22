@@ -19,3 +19,13 @@ There still might be a replay attack. This is what the generated uuid is for. Ev
 If the hashes are equal and the uuid does not exist in the database yet an OK response can be send back. <br />
 Obviously the web server also encrypts its response in the same manner as seen in the prior image using the privateKey of the web server. <br />
 ![](https://raw.githubusercontent.com/Pjiwm/circle-project/dev/doc-diagrams/response.jpg)
+
+## Application flow in the android app
+A private key is given to the user beforehand.
+
+![](https://raw.githubusercontent.com/Pjiwm/circle-project/main/doc-diagrams/SecurityFlowCircle.png)
+
+## Application flow in the TruYou Angular web app
+During the fill form process a private key will be inserted. This is where the user logs in.
+
+![](https://raw.githubusercontent.com/Pjiwm/circle-project/main/doc-diagrams/sequence%20diagram.jpeg)
