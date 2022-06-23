@@ -7,7 +7,7 @@ When sending a request a v4 UUID is attached next to the hash of the object that
 A JSON array with these two values is encrypted with the private key. The JSON array is converted to a string for consistency accros Javascript and Java. <br />
 (This could also be the backend server, when sending something back) <br />
 This is the signature and will be placed together with the plain object in the request. <br />
-![](https://github.com/Pjiwm/circle-project/blob/dev/doc-diagrams/requests.jpg)
+![](https://github.com/Pjiwm/circle-project/blob/dev/doc-diagrams/encryptionDiagram.jpg)
 
 #### Decryption
 A request should also be broken down later to check its integrity and to do something with its content. <br />
@@ -18,7 +18,7 @@ The plain object in the request is hashed and this hash is compared to the hash 
 Checking the hash alone does not protect against a replay attack. This is what the generated uuid is for. Every uuid that has been used is stored in the database on the web server. If the uuid exists in the database the request has already been sent before, hence the package has been sent twice and is therefore a replay attack. <br />
 If the hashes are equal and the uuid does not exist in the database, an OK response is sent back. <br />
 The web server also encrypts its response in the same manner as seen in the prior image using the privateKey of the web server. <br />
-![](https://raw.githubusercontent.com/Pjiwm/circle-project/dev/doc-diagrams/response.jpg)
+![](https://raw.githubusercontent.com/Pjiwm/circle-project/dev/doc-diagrams/decryptionDiagram.jpg)
 
 ## Flow of the frontends
 
