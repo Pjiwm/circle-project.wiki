@@ -7,7 +7,6 @@ The web app can be deployed to a host of choice, however the code contains a con
 Both the node media server and the web server (backend) need to run on their own port. Ideally port 3000 and 3001.
 These port for the web server can be changed with the environment variable `PORT`.
 The web server requires connection to mongoDB. To specify the connection url set the environment variable for `MONGO_DB_CONNECTION` to the database url.
-Generate a key pair for the web server. This is to ensure integrity from both ends. set the public and private key values with the environment variables: `PRIVATEKEY_SERVER` `PUBLICKEY_SERVER`
 Deploy the two components together to a server.
 
 ## Publishing the Android app
@@ -28,11 +27,11 @@ For chatting it communicates with the android app, as a transparent person (stre
 The paragraph above already explained how the web server communicates with the web app. For persisting data the web server communicates with the Mongo Database. The web server also communicates with the Node Media server. These two components are already close together as they can run together on the same physical server. They communicate mainly for distributing streaming urls.
 
 When a transparent person livestreams via the android app it will send over the stream via RTMP to the Node Media server.
-Chatting goes via the web server as said before.
+Chatting goes via the previously mentioned web server.
 
 ![](https://github.com/Pjiwm/circle-project/blob/main/doc-diagrams/Deployment%20Diagram.jpeg)
 
 ## Keys for each component
 For each application keys are needed.
 Key pairs are generated on the web server and the private keys are physically given to TruYou users and transparents persons.
-As shown before with an environment variable the web server has its own keys pair as well.
+The key pair of the web server is hard-coded in keys.ts.
