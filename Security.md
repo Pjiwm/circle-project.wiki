@@ -32,3 +32,12 @@ During the fill form process a private key will be inserted. This is where the u
 In the center of the diagram `KeyUtils` is referenced. This is a library in the monorepo. The same utils can be used in both front and back end. This helps with encryption and decryption consistency.
 
 ![](https://raw.githubusercontent.com/Pjiwm/circle-project/main/doc-diagrams/sequence%20diagram.jpeg)
+
+## CDN
+
+We chose not to use a CDN service because of the following reasons:
+* Lack of time. The time required to correctly implement a CDN would take more time than we had available.
+* High cost. CDN services are very expensive, and our current service does not generate enough revenue to justify such an expense.
+* Users are local. Our users are located in Breda and the surrounding area. A CDN would not help us.
+
+If our userbase was global and large it would be feasible to implement a CDN. The users would be able to provide us with revenue, and this revenue could be used to buy the CDN services. This would also mean that the latency of far-away users would be improved. Low latency has been proven to increase user activity, causing revenue to increase even further.
