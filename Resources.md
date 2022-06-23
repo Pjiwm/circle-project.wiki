@@ -55,7 +55,7 @@
       }
 ```
 ## Person
-* `GET` `/person` Get all persons
+* `GET` `/person` Get all people
 ```JSON
 [
      {
