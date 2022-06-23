@@ -9,6 +9,8 @@ The application contains of 4 different components of which 2 work next to each 
 - Streaming app - an android app written in Kotlin and Java
 - A backend server - a Node backend using Express written in TS + mongoDB connection
 - A media server - a media server using node and Express + mongoDB connection
+
+The TruYou app, the backend server, the media server and all shared code in the libs folder are part of [the monorepo](https://github.com/Pjiwm/circle-project) and as such are written in either Javascript or Typescript. [The android app](https://github.com/Pjiwm/circle-android/) has seperate implementations of all shared code in the libs folder, as it cannot use Typescript code. It is also hosted as a seperate repository but can be found in the apps folder in the monorepo as a submodule.
 # Additional information
 
 ### Project Description (in Dutch)
