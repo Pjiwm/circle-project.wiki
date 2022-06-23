@@ -7,7 +7,7 @@ Complex security processes are explained using diagrams.
 The application contains of 4 different components of which 2 work next to each other.
 - TruYou - A web app made with Angular
 - Streaming app - an android app written in Kotlin and Java
-- A backend server - an Node backend using Express written in TS + mongoDB connection
+- A backend server - a Node backend using Express written in TS + mongoDB connection
 - A media server - a media server using node and Express + mongoDB connection
 # Additional information
 
