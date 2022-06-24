@@ -29,7 +29,7 @@ The paragraph above already explained how the web server communicates with the w
 When a transparent person livestreams via the android app it will send over the stream via RTMP to the Node Media server.
 Chatting goes via the previously mentioned web server.
 
-![](https://github.com/Pjiwm/circle-project/blob/main/doc-diagrams/Deployment%20Diagram.jpeg)
+![](https://raw.githubusercontent.com/Pjiwm/circle-project/main/doc-diagrams/Deployment%20Diagram.jpeg)
 
 ## Keys for each component
 For each application keys are needed.
