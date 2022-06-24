@@ -153,7 +153,7 @@ The other models are not of any use in the android app. Its purpose is to send t
 ## Other models
 
 ### Ui Model
-<img src="https://github.com/Pjiwm/circle-project/blob/dev/doc-diagrams/UImockup.jpeg" alt="ui mockup" width="1000px"/>
+<img src="https://raw.githubusercontent.com/Pjiwm/circle-project/dev/doc-diagrams/UImockup.jpeg" alt="ui mockup" width="1000px"/>
 
 ### Class Diagram
-<img src="https://github.com/Pjiwm/circle-project/blob/dev/doc-diagrams/DomainObjectDiagram.jpeg" alt="Class diagram" width="800px"/>
+<img src="https://raw.githubusercontent.com/Pjiwm/circle-project/dev/doc-diagrams/DomainObjectDiagram.jpeg" alt="Class diagram" width="800px"/>
