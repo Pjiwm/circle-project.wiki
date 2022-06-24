@@ -7,7 +7,7 @@ When sending a request a v4 UUID is attached next to the hash of the object that
 A JSON array with these two values is encrypted with the private key. The JSON array is converted to a string for consistency accros Javascript and Java. <br />
 (This could also be the backend server, when sending something back) <br />
 This is the signature and will be placed together with the plain object in the request. <br />
-![](https://github.com/Pjiwm/circle-project/blob/dev/doc-diagrams/encryptionDiagram.jpg)
+![](https://raw.githubusercontent.com/Pjiwm/circle-project/dev/doc-diagrams/encryptionDiagram.jpg)
 
 #### Decryption
 A request should also be broken down later to check its integrity and to do something with its content. <br />
