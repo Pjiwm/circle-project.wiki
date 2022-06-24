@@ -1,5 +1,5 @@
 # Waarom we berichten die in Java geëncrypt zijn niet in Javascript kunnen decrypten
-![](https://github.com/Pjiwm/circle-project/blob/dev/doc-diagrams/diagram%20encryption.png)  
+![](https://raw.githubusercontent.com/Pjiwm/circle-project/dev/doc-diagrams/diagram%20encryption.png)  
 _De huidige situatie_
 ## Hoe werkt Java encryptie
 Java heeft de ingebouwde encrypt functie Cipher.encrypt. Deze output een byte array. Deze Java methode leest de bytearray in als een set bits oftewel een signed bit array.
